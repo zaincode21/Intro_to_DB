@@ -1,6 +1,8 @@
 import mysql.connector
 from mysql.connector import errorcode
 
+import utils.transport
+import utils.session
 def create_database(cursor):
     try:
         cursor.execute("CREATE DATABASE IF NOT EXISTS alx_book_store")
